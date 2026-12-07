@@ -144,6 +144,7 @@ payload:
   - DOMAIN-SUFFIX,siloh-ns1.plutotv.net
   - DOMAIN-SUFFIX,sis-global.prod.samsungtv.plus
   - DOMAIN-SUFFIX,sk.delivery.roku.com
+  - DOMAIN-SUFFIX,slh.kop.homes
   - DOMAIN-SUFFIX,stream.bottledesk.net
   - DOMAIN-SUFFIX,tgbot-sub.sharewithyou.dpdns.org
   - DOMAIN-SUFFIX,tsb-mega.i9.ee
