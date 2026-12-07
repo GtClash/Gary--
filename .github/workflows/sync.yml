@@ -1,0 +1,28 @@
+name: sync gary-cdn
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: regenerate gary-cdn.yaml
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          url = 'https://raw.githubusercontent.com/marcuccilli/gary/refs/heads/main/iptv_clash.yaml'
+          src = urllib.request.urlopen(url, timeout=30).read().decode('utf-8').splitlines()
+          entries = sorted(set(l for l in src if l.strip().startswith('- DOMAIN-SUFFIX,') and ('cloudfront.net' in l or 'akamaized.net' in l)))
+          with open('gary-cdn.yaml', 'w', encoding='utf-8') as f:
+              f.write('payload:\n')
+              for l in entries:
+                  f.write(l + '\n')
+          print(f'entries: {len(entries)}')
+          PY
+      - name: commit if changed
+        run: |
+          git diff --quiet gary-cdn.yaml || { git config user.name 'github-actions[bot]'; git config user.email 'github-actions[bot]@users.noreply.github.com'; git add gary-cdn.yaml; git commit -m 'sync gary-cdn from upstream'; git push; }
