@@ -113,6 +113,7 @@ payload:
   - DOMAIN-SUFFIX,pb-xp0ozx9lyqeiv.akamaized.net
   - DOMAIN-SUFFIX,pb-zjy36qhp8e8cz.akamaized.net
   - DOMAIN-SUFFIX,qrg.akamaized.net
+  - DOMAIN-SUFFIX,sr-live-weigel1.akamaized.net
   - DOMAIN-SUFFIX,turnerlive.akamaized.net
   - DOMAIN-SUFFIX,unified-ad-segment-cdn-ak-us-east-2.akamaized.net
   - DOMAIN-SUFFIX,vs-hls-push-ww-live.akamaized.net
