@@ -57,6 +57,7 @@ payload:
   - DOMAIN-SUFFIX,amg00353-lionsgatestudio-hersphere-lgus-3vv9h.amagi.tv
   - DOMAIN-SUFFIX,amg00375-amg00375c7-xumo-us-10111.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv
   - DOMAIN-SUFFIX,amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv
@@ -78,6 +79,7 @@ payload:
   - DOMAIN-SUFFIX,amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
   - DOMAIN-SUFFIX,amg01438-ewscrippscompan-ionplus-tablo-8lmg6.amagi.tv
   - DOMAIN-SUFFIX,amg01442-pelmorexcorp-theweathernetwork-lgca-f0v2i.amagi.tv
+  - DOMAIN-SUFFIX,amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv
   - DOMAIN-SUFFIX,amg01448-samsungin-ndtv24x7-samsungin-ad.amagi.tv
   - DOMAIN-SUFFIX,amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv
@@ -100,7 +102,9 @@ payload:
   - DOMAIN-SUFFIX,bbb-billi-xumo.otteravision.com
   - DOMAIN-SUFFIX,bbb-bowl-xumo.otteravision.com
   - DOMAIN-SUFFIX,bgdc.live
+  - DOMAIN-SUFFIX,bitrate1.isml
   - DOMAIN-SUFFIX,bixdfxtj.frexdns.com
+  - DOMAIN-SUFFIX,blacknewschannel-xumo-us.amagi.tv
   - DOMAIN-SUFFIX,c.mjh.nz
   - DOMAIN-SUFFIX,cdn-ue1-prod.tsv2.amagi.tv
   - DOMAIN-SUFFIX,cdn-uw2-prod.tsv2.amagi.tv
@@ -114,10 +118,12 @@ payload:
   - DOMAIN-SUFFIX,com.apple.streamingkeydelivery
   - DOMAIN-SUFFIX,com.streamcenter.logo
   - DOMAIN-SUFFIX,d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com
+  - DOMAIN-SUFFIX,d8975dc3.wurl.com
   - DOMAIN-SUFFIX,dai.google.com
   - DOMAIN-SUFFIX,dejatedemamadas.neospaxy.top
   - DOMAIN-SUFFIX,digi.dtv3.lol
   - DOMAIN-SUFFIX,e8975o.7odxv0l067ka.net
+  - DOMAIN-SUFFIX,ebsonair.ebs.co.kr
   - DOMAIN-SUFFIX,ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,echo8k.com
   - DOMAIN-SUFFIX,edge01.cdn.omxx.net
@@ -135,6 +141,7 @@ payload:
   - DOMAIN-SUFFIX,i.mjh.nz
   - DOMAIN-SUFFIX,infinitetv.xyz
   - DOMAIN-SUFFIX,init-mi-4179564734.hls
+  - DOMAIN-SUFFIX,iptv-rules.1688848.xyz
   - DOMAIN-SUFFIX,iptvcat.net
   - DOMAIN-SUFFIX,iptvch2.com
   - DOMAIN-SUFFIX,ipv4.pluto.tv
@@ -150,13 +157,16 @@ payload:
   - DOMAIN-SUFFIX,linear-938.frequency.stream
   - DOMAIN-SUFFIX,linear.vevo.com
   - DOMAIN-SUFFIX,live-content-cf.xumo.com
+  - DOMAIN-SUFFIX,live-gbnews.simplestreamcdn.com
   - DOMAIN-SUFFIX,live-manifest.production-public.tubi.io
   - DOMAIN-SUFFIX,live-uk.s4c-cdn.co.uk
+  - DOMAIN-SUFFIX,live.france24.com
   - DOMAIN-SUFFIX,live.livx
   - DOMAIN-SUFFIX,live20.bozztv.com
   - DOMAIN-SUFFIX,livestream.pbskids.org
   - DOMAIN-SUFFIX,localnow.com
   - DOMAIN-SUFFIX,lonestar-rakuten.amagi.tv
+  - DOMAIN-SUFFIX,mediapackage-sky-hgtv-source.fullscreen.nz
   - DOMAIN-SUFFIX,mumbai-edge.smartplaytv.in
   - DOMAIN-SUFFIX,n-2-1.eu.cdn-redge.media
   - DOMAIN-SUFFIX,n-2-2.eu.cdn-redge.media
@@ -165,8 +175,11 @@ payload:
   - DOMAIN-SUFFIX,na.linear.zype.com
   - DOMAIN-SUFFIX,naori-test.netgenx.site
   - DOMAIN-SUFFIX,news20e7hhcb.airspace-cdn.cbsivideo.com
+  - DOMAIN-SUFFIX,nhk.lls.pbs.org
   - DOMAIN-SUFFIX,nhl-firetv.amagi.tv
   - DOMAIN-SUFFIX,nosey-intl-1-samsungau.amagi.tv
+  - DOMAIN-SUFFIX,onair.cdn.tvchosun.com
+  - DOMAIN-SUFFIX,onair2.cdn.tvchosun.com
   - DOMAIN-SUFFIX,php.jdshipin.com
   - DOMAIN-SUFFIX,playout.pegasus.funkechannels.de
   - DOMAIN-SUFFIX,poolc6cg1ead.airspace-cdn.cbsivideo.com
@@ -176,6 +189,7 @@ payload:
   - DOMAIN-SUFFIX,rightsboosterltd-scl-1-us.xumo.wurl.tv
   - DOMAIN-SUFFIX,royallivetv.club
   - DOMAIN-SUFFIX,rt-glb.rttv.com
+  - DOMAIN-SUFFIX,rtvelivestream.rtve.es
   - DOMAIN-SUFFIX,s10host1.localnow.api.cms.amdvids.com
   - DOMAIN-SUFFIX,s11host2.localnow.api.cms.amdvids.com
   - DOMAIN-SUFFIX,s2host5.localnow.api.cms.amdvids.com
@@ -214,6 +228,7 @@ payload:
   - DOMAIN-SUFFIX,tvsen6.aynaott.com
   - DOMAIN-SUFFIX,twcprod-live.twc-tv.com
   - DOMAIN-SUFFIX,usatodaynews-samsungus-tsv2-ghkcu.amagi.tv
+  - DOMAIN-SUFFIX,vicetv-vicefast1-firetv.amagi.tv
   - DOMAIN-SUFFIX,wurlgameshownetwork.global.transmit.live
   - DOMAIN-SUFFIX,www.samsung.com
   - DOMAIN-SUFFIX,xumo-drct-skynews-nc91a.fast.nbcuni.com
