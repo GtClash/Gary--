@@ -126,5 +126,6 @@ payload:
   - DOMAIN-SUFFIX,sr-live-weigel1.akamaized.net
   - DOMAIN-SUFFIX,tagesschau.akamaized.net
   - DOMAIN-SUFFIX,turnerlive.akamaized.net
+  - DOMAIN-SUFFIX,unified-ad-segment-cdn-ak-us-east-1.akamaized.net
   - DOMAIN-SUFFIX,unified-ad-segment-cdn-ak-us-east-2.akamaized.net
   - DOMAIN-SUFFIX,vs-hls-push-ww-live.akamaized.net
