@@ -28,6 +28,7 @@ payload:
   - DOMAIN-SUFFIX,9d3b46a9.wurl.com
   - DOMAIN-SUFFIX,9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,a-cdn.klowdtv.com
+  - DOMAIN-SUFFIX,ads.its-newid.net
   - DOMAIN-SUFFIX,aegis-cloudfront.tubi.video
   - DOMAIN-SUFFIX,aegis.production-public.tubi.io
   - DOMAIN-SUFFIX,aenetworks.global.transmit.live
@@ -35,12 +36,14 @@ payload:
   - DOMAIN-SUFFIX,amc-amcpresents-1-us.xumo.wurl.tv
   - DOMAIN-SUFFIX,amc-rushbyamc-1-us.vizio.wurl.tv
   - DOMAIN-SUFFIX,amd-mediator-eolq3tk4la-uk.a.run.app
+  - DOMAIN-SUFFIX,amg00047-tastemade-tastemadetravel-tablo-3df47.amagi.tv
   - DOMAIN-SUFFIX,amg00089-bellmedia-amg00089c16-lg-ca-9432.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00089-bellmedia-amg00089c17-lg-ca-9431.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00106-france24-france24-samsunguk-qvpp8.amagi.tv
   - DOMAIN-SUFFIX,amg00136-wbd-amg00136c10-lg-us-1934.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00136-wbd-amg00136c14-lg-us-1937.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00136-wbd-amg00136c16-xumo-us-6502.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg00136-wbd-amg00136c18-tablo-us-7203.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00136-wbd-amg00136c41-lg-us-3570.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00136-wbd-amg00136c83-lg-us-9807.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg00136-wbd-amg00136c9-lg-us-1935.playouts.now.amagi.tv
@@ -110,6 +113,7 @@ payload:
   - DOMAIN-SUFFIX,d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com
   - DOMAIN-SUFFIX,d8975dc3.wurl.com
   - DOMAIN-SUFFIX,dai.google.com
+  - DOMAIN-SUFFIX,dark-test.duckdns.org
   - DOMAIN-SUFFIX,dejatedemamadas.neospaxy.top
   - DOMAIN-SUFFIX,digi.dtv3.lol
   - DOMAIN-SUFFIX,e8975o.7odxv0l067ka.net
@@ -154,6 +158,7 @@ payload:
   - DOMAIN-SUFFIX,livestream.pbskids.org
   - DOMAIN-SUFFIX,localnow.com
   - DOMAIN-SUFFIX,lonestar-rakuten.amagi.tv
+  - DOMAIN-SUFFIX,mcdn-01.plutotv.net
   - DOMAIN-SUFFIX,mediapackage-sky-hgtv-source.fullscreen.nz
   - DOMAIN-SUFFIX,mumbai-edge.smartplaytv.in
   - DOMAIN-SUFFIX,n-2-1.eu.cdn-redge.media
@@ -189,6 +194,7 @@ payload:
   - DOMAIN-SUFFIX,sis-global.prod.samsungtv.plus
   - DOMAIN-SUFFIX,sk.delivery.roku.com
   - DOMAIN-SUFFIX,slh.kop.homes
+  - DOMAIN-SUFFIX,ssai.its-newid.net
   - DOMAIN-SUFFIX,static.wikia.nocookie.net
   - DOMAIN-SUFFIX,stream.bottledesk.net
   - DOMAIN-SUFFIX,streaming.aurora.enhanced.live

@@ -16,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,d1d726ny1vain2.cloudfront.net
   - DOMAIN-SUFFIX,d1e9r0b71zfwk7.cloudfront.net
   - DOMAIN-SUFFIX,d1em2hga7sgumq.cloudfront.net
+  - DOMAIN-SUFFIX,d1ewctnvcwvvvu.cloudfront.net
   - DOMAIN-SUFFIX,d1ieuq3tbxyiyt.cloudfront.net
   - DOMAIN-SUFFIX,d1kqz1q7knpsue.cloudfront.net
   - DOMAIN-SUFFIX,d1kx9y4yhe8h6h.cloudfront.net
@@ -25,6 +26,8 @@ payload:
   - DOMAIN-SUFFIX,d1p10fe1a9f857.cloudfront.net
   - DOMAIN-SUFFIX,d1s7megtamek6r.cloudfront.net
   - DOMAIN-SUFFIX,d1sknsnbkyvie.cloudfront.net
+  - DOMAIN-SUFFIX,d1tv319beetxim.cloudfront.net
+  - DOMAIN-SUFFIX,d1ufum91jeaftb.cloudfront.net
   - DOMAIN-SUFFIX,d1xc25jm9e0l4b.cloudfront.net
   - DOMAIN-SUFFIX,d21vn5eki5qsdi.cloudfront.net
   - DOMAIN-SUFFIX,d21xx25clbv3i1.cloudfront.net
@@ -40,10 +43,13 @@ payload:
   - DOMAIN-SUFFIX,d2hdqrshyzxswl.cloudfront.net
   - DOMAIN-SUFFIX,d2idp3hzkhjpih.cloudfront.net
   - DOMAIN-SUFFIX,d2irko5f9gt1c5.cloudfront.net
+  - DOMAIN-SUFFIX,d2ohjz6o1pn8i1.cloudfront.net
+  - DOMAIN-SUFFIX,d2pfujqolhtjmo.cloudfront.net
   - DOMAIN-SUFFIX,d2tf00ui4li17s.cloudfront.net
   - DOMAIN-SUFFIX,d2tuyivcrvbj81.cloudfront.net
   - DOMAIN-SUFFIX,d2v2e5kw14egus.cloudfront.net
   - DOMAIN-SUFFIX,d2w9q46ikgrcwx.cloudfront.net
+  - DOMAIN-SUFFIX,d2yc3s627a2oar.cloudfront.net
   - DOMAIN-SUFFIX,d36r8jifhgsk5j.cloudfront.net
   - DOMAIN-SUFFIX,d37i8mvsaxucfl.cloudfront.net
   - DOMAIN-SUFFIX,d38d8jwr5u7ckx.cloudfront.net
@@ -59,6 +65,7 @@ payload:
   - DOMAIN-SUFFIX,d3hqevbyoxtkoi.cloudfront.net
   - DOMAIN-SUFFIX,d3j50s1rkjmwi9.cloudfront.net
   - DOMAIN-SUFFIX,d3o593mz1glx8d.cloudfront.net
+  - DOMAIN-SUFFIX,d3obzuquz8t058.cloudfront.net
   - DOMAIN-SUFFIX,d3pnbvng3bx2nj.cloudfront.net
   - DOMAIN-SUFFIX,d3pxo1qcgzxtxs.cloudfront.net
   - DOMAIN-SUFFIX,d3qwwydnxv5vo9.cloudfront.net
@@ -90,30 +97,39 @@ payload:
   - DOMAIN-SUFFIX,nmx1ota.akamaized.net
   - DOMAIN-SUFFIX,pb-0ix3l1oxmg1fj.akamaized.net
   - DOMAIN-SUFFIX,pb-0n3n2ej0w8pl9.akamaized.net
+  - DOMAIN-SUFFIX,pb-137agpk5fqieb.akamaized.net
   - DOMAIN-SUFFIX,pb-41uwb26l8gvwx.akamaized.net
   - DOMAIN-SUFFIX,pb-5itqeen09owrs.akamaized.net
   - DOMAIN-SUFFIX,pb-6csswagmy4nat.akamaized.net
   - DOMAIN-SUFFIX,pb-6w5xz3ro0hrz5.akamaized.net
+  - DOMAIN-SUFFIX,pb-774r1zuspmpzs.akamaized.net
   - DOMAIN-SUFFIX,pb-77gnnki2avwyv.akamaized.net
   - DOMAIN-SUFFIX,pb-7k9tqpp5wqdnj.akamaized.net
+  - DOMAIN-SUFFIX,pb-7pw8xld2p503s.akamaized.net
+  - DOMAIN-SUFFIX,pb-910pf4kivftcj.akamaized.net
   - DOMAIN-SUFFIX,pb-clwlfvkqpn19r.akamaized.net
+  - DOMAIN-SUFFIX,pb-dgcrtrqyg4f3h.akamaized.net
   - DOMAIN-SUFFIX,pb-dqygo4og63axy.akamaized.net
   - DOMAIN-SUFFIX,pb-ehs1glsha1juy.akamaized.net
   - DOMAIN-SUFFIX,pb-fbdfahhani6sz.akamaized.net
   - DOMAIN-SUFFIX,pb-ft51qiiwihqtb.akamaized.net
+  - DOMAIN-SUFFIX,pb-gmvssisb10mrm.akamaized.net
   - DOMAIN-SUFFIX,pb-hum8cczphcrpf.akamaized.net
   - DOMAIN-SUFFIX,pb-iiczlgfysam0q.akamaized.net
   - DOMAIN-SUFFIX,pb-k71qdbyvm4gcs.akamaized.net
   - DOMAIN-SUFFIX,pb-k9ze87giq7fqf.akamaized.net
   - DOMAIN-SUFFIX,pb-ljudrmfw5j68n.akamaized.net
+  - DOMAIN-SUFFIX,pb-m3jpdemazjtw1.akamaized.net
   - DOMAIN-SUFFIX,pb-m89wlp8flmjzf.akamaized.net
   - DOMAIN-SUFFIX,pb-mjr9205rtv7fy.akamaized.net
   - DOMAIN-SUFFIX,pb-pskpwdav4v1e3.akamaized.net
   - DOMAIN-SUFFIX,pb-qkurwwnhowqg3.akamaized.net
   - DOMAIN-SUFFIX,pb-qyrvophnifz47.akamaized.net
   - DOMAIN-SUFFIX,pb-rlo4if9lnjthw.akamaized.net
+  - DOMAIN-SUFFIX,pb-rvq329k5ixifc.akamaized.net
   - DOMAIN-SUFFIX,pb-tc97nokxg85ph.akamaized.net
   - DOMAIN-SUFFIX,pb-tcsruiaw9dc0i.akamaized.net
+  - DOMAIN-SUFFIX,pb-txeb23s0zqdiy.akamaized.net
   - DOMAIN-SUFFIX,pb-usmbvsgwcg8pc.akamaized.net
   - DOMAIN-SUFFIX,pb-wgi5ljoabjgdm.akamaized.net
   - DOMAIN-SUFFIX,pb-wmei1j77c66s0.akamaized.net
