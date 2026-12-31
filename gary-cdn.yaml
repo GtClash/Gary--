@@ -4,6 +4,8 @@ payload:
   - DOMAIN-SUFFIX,abcnews-livestreams.akamaized.net
   - DOMAIN-SUFFIX,amdlive-ch01-ctnd-com.akamaized.net
   - DOMAIN-SUFFIX,cc-52950m0v2qv0p.akamaized.net
+  - DOMAIN-SUFFIX,cc-mgr91yrk4pehy.akamaized.net
+  - DOMAIN-SUFFIX,cdn-euronews.akamaized.net
   - DOMAIN-SUFFIX,citynewsregional.akamaized.net
   - DOMAIN-SUFFIX,d11r33s5i066xh.cloudfront.net
   - DOMAIN-SUFFIX,d12d7l9tv5dqq8.cloudfront.net
@@ -20,11 +22,14 @@ payload:
   - DOMAIN-SUFFIX,d1ieuq3tbxyiyt.cloudfront.net
   - DOMAIN-SUFFIX,d1kqz1q7knpsue.cloudfront.net
   - DOMAIN-SUFFIX,d1kx9y4yhe8h6h.cloudfront.net
+  - DOMAIN-SUFFIX,d1mgh147xpmgs8.cloudfront.net
   - DOMAIN-SUFFIX,d1n314cytqn9r3.cloudfront.net
+  - DOMAIN-SUFFIX,d1nhni5l2n8hjt.cloudfront.net
   - DOMAIN-SUFFIX,d1ody4lxtt6ze8.cloudfront.net
   - DOMAIN-SUFFIX,d1or3dijypy7w9.cloudfront.net
   - DOMAIN-SUFFIX,d1p10fe1a9f857.cloudfront.net
   - DOMAIN-SUFFIX,d1s7megtamek6r.cloudfront.net
+  - DOMAIN-SUFFIX,d1si3n1st4nkgb.cloudfront.net
   - DOMAIN-SUFFIX,d1sknsnbkyvie.cloudfront.net
   - DOMAIN-SUFFIX,d1tv319beetxim.cloudfront.net
   - DOMAIN-SUFFIX,d1ufum91jeaftb.cloudfront.net
@@ -43,6 +48,7 @@ payload:
   - DOMAIN-SUFFIX,d2hdqrshyzxswl.cloudfront.net
   - DOMAIN-SUFFIX,d2idp3hzkhjpih.cloudfront.net
   - DOMAIN-SUFFIX,d2irko5f9gt1c5.cloudfront.net
+  - DOMAIN-SUFFIX,d2lk5u59tns74c.cloudfront.net
   - DOMAIN-SUFFIX,d2ohjz6o1pn8i1.cloudfront.net
   - DOMAIN-SUFFIX,d2pfujqolhtjmo.cloudfront.net
   - DOMAIN-SUFFIX,d2tf00ui4li17s.cloudfront.net
@@ -63,12 +69,14 @@ payload:
   - DOMAIN-SUFFIX,d3ejxpiq19cu3i.cloudfront.net
   - DOMAIN-SUFFIX,d3f4oii5n0oeqi.cloudfront.net
   - DOMAIN-SUFFIX,d3hqevbyoxtkoi.cloudfront.net
+  - DOMAIN-SUFFIX,d3ify425qsio2d.cloudfront.net
   - DOMAIN-SUFFIX,d3j50s1rkjmwi9.cloudfront.net
   - DOMAIN-SUFFIX,d3o593mz1glx8d.cloudfront.net
   - DOMAIN-SUFFIX,d3obzuquz8t058.cloudfront.net
   - DOMAIN-SUFFIX,d3pnbvng3bx2nj.cloudfront.net
   - DOMAIN-SUFFIX,d3pxo1qcgzxtxs.cloudfront.net
   - DOMAIN-SUFFIX,d3qwwydnxv5vo9.cloudfront.net
+  - DOMAIN-SUFFIX,d3sp12rkfenklh.cloudfront.net
   - DOMAIN-SUFFIX,d3ugbz7t7lf3ux.cloudfront.net
   - DOMAIN-SUFFIX,d3vmpkkd3o2grv.cloudfront.net
   - DOMAIN-SUFFIX,d4whmvwm0rdvi.cloudfront.net
@@ -86,6 +94,7 @@ payload:
   - DOMAIN-SUFFIX,dn7vkzd5khpp3.cloudfront.net
   - DOMAIN-SUFFIX,dnf08l6u6uxnz.cloudfront.net
   - DOMAIN-SUFFIX,doumbtmvnsp0z.cloudfront.net
+  - DOMAIN-SUFFIX,dqga3jatxofgx.cloudfront.net
   - DOMAIN-SUFFIX,ds2c506obo7m8.cloudfront.net
   - DOMAIN-SUFFIX,dt1s4l2cmiyit.cloudfront.net
   - DOMAIN-SUFFIX,dtpafgv4jlncv.cloudfront.net
@@ -138,10 +147,13 @@ payload:
   - DOMAIN-SUFFIX,qrg.akamaized.net
   - DOMAIN-SUFFIX,qvc-amd-live.akamaized.net
   - DOMAIN-SUFFIX,rcavlive-dai.akamaized.net
+  - DOMAIN-SUFFIX,rch01e-alive-hls.akamaized.net
   - DOMAIN-SUFFIX,rmtv.akamaized.net
   - DOMAIN-SUFFIX,sr-live-weigel1.akamaized.net
   - DOMAIN-SUFFIX,tagesschau.akamaized.net
   - DOMAIN-SUFFIX,turnerlive.akamaized.net
   - DOMAIN-SUFFIX,unified-ad-segment-cdn-ak-us-east-1.akamaized.net
   - DOMAIN-SUFFIX,unified-ad-segment-cdn-ak-us-east-2.akamaized.net
+  - DOMAIN-SUFFIX,vg-zeefta.akamaized.net
+  - DOMAIN-SUFFIX,vg-zeefta1.akamaized.net
   - DOMAIN-SUFFIX,vs-hls-push-ww-live.akamaized.net
