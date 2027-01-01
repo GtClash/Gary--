@@ -3,8 +3,16 @@ payload:
   - DOMAIN-SUFFIX,abc-news-dmd-streams-1.akamaized.net
   - DOMAIN-SUFFIX,abcnews-livestreams.akamaized.net
   - DOMAIN-SUFFIX,amdlive-ch01-ctnd-com.akamaized.net
+  - DOMAIN-SUFFIX,cc-0q3v51a8645gm.akamaized.net
+  - DOMAIN-SUFFIX,cc-2jbavv6h79rgm.akamaized.net
+  - DOMAIN-SUFFIX,cc-3igtzk40r7vgm.akamaized.net
   - DOMAIN-SUFFIX,cc-52950m0v2qv0p.akamaized.net
+  - DOMAIN-SUFFIX,cc-5flf3i3f5p2iz.akamaized.net
+  - DOMAIN-SUFFIX,cc-ap2usymrw1h7m.akamaized.net
+  - DOMAIN-SUFFIX,cc-b74u7n2p23c4a.akamaized.net
   - DOMAIN-SUFFIX,cc-mgr91yrk4pehy.akamaized.net
+  - DOMAIN-SUFFIX,cc-p7tiuav528zx0.akamaized.net
+  - DOMAIN-SUFFIX,cc-pa9q0drl55cny.akamaized.net
   - DOMAIN-SUFFIX,cdn-euronews.akamaized.net
   - DOMAIN-SUFFIX,citynewsregional.akamaized.net
   - DOMAIN-SUFFIX,d11r33s5i066xh.cloudfront.net
@@ -22,6 +30,7 @@ payload:
   - DOMAIN-SUFFIX,d1ieuq3tbxyiyt.cloudfront.net
   - DOMAIN-SUFFIX,d1kqz1q7knpsue.cloudfront.net
   - DOMAIN-SUFFIX,d1kx9y4yhe8h6h.cloudfront.net
+  - DOMAIN-SUFFIX,d1l55emuitfxln.cloudfront.net
   - DOMAIN-SUFFIX,d1mgh147xpmgs8.cloudfront.net
   - DOMAIN-SUFFIX,d1n314cytqn9r3.cloudfront.net
   - DOMAIN-SUFFIX,d1nhni5l2n8hjt.cloudfront.net
@@ -37,6 +46,7 @@ payload:
   - DOMAIN-SUFFIX,d21vn5eki5qsdi.cloudfront.net
   - DOMAIN-SUFFIX,d21xx25clbv3i1.cloudfront.net
   - DOMAIN-SUFFIX,d25lps4m0jar17.cloudfront.net
+  - DOMAIN-SUFFIX,d26q4ml3kgzd24.cloudfront.net
   - DOMAIN-SUFFIX,d276kfco8k209c.cloudfront.net
   - DOMAIN-SUFFIX,d284aawtm5vi48.cloudfront.net
   - DOMAIN-SUFFIX,d28utijtz3xtdc.cloudfront.net
@@ -70,6 +80,7 @@ payload:
   - DOMAIN-SUFFIX,d3f4oii5n0oeqi.cloudfront.net
   - DOMAIN-SUFFIX,d3hqevbyoxtkoi.cloudfront.net
   - DOMAIN-SUFFIX,d3ify425qsio2d.cloudfront.net
+  - DOMAIN-SUFFIX,d3is52sgpnlx4c.cloudfront.net
   - DOMAIN-SUFFIX,d3j50s1rkjmwi9.cloudfront.net
   - DOMAIN-SUFFIX,d3o593mz1glx8d.cloudfront.net
   - DOMAIN-SUFFIX,d3obzuquz8t058.cloudfront.net
@@ -94,6 +105,7 @@ payload:
   - DOMAIN-SUFFIX,dn7vkzd5khpp3.cloudfront.net
   - DOMAIN-SUFFIX,dnf08l6u6uxnz.cloudfront.net
   - DOMAIN-SUFFIX,doumbtmvnsp0z.cloudfront.net
+  - DOMAIN-SUFFIX,dp86zvvitxks3.cloudfront.net
   - DOMAIN-SUFFIX,dqga3jatxofgx.cloudfront.net
   - DOMAIN-SUFFIX,ds2c506obo7m8.cloudfront.net
   - DOMAIN-SUFFIX,dt1s4l2cmiyit.cloudfront.net
